@@ -1,0 +1,44 @@
+List of Factions :
+
+
+Countries :
+- Australia
+- Brazil
+- Canada
+- China
+- France
+- Israël
+- Mexico
+- North Korea
+- South Korea
+- Russia
+- Sweden
+- Switzerland
+- United Kingdom
+- Usa
+- Ukraine
+
+Politics :
+- Ecologists
+
+Religious :
+- Buddhists monks
+- Christians
+- Muslims
+- Jewish
+
+Extremists :
+- Anarchists
+- Anarcho-Communists
+- Anarcho-Feminists
+- Antifascists
+- Radical ecologists
+- Femen
+- Ku Klux Klan
+- Skinheads
+- Terrorists Islamists
+- Yellow Vests
+
+Mafias :
+- Italians mafiosi
+- Yakuzas
