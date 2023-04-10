@@ -2,7 +2,7 @@ List of Factions :
 
 
 Countries :
-- Australia
+- [Australia](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Australia)
 - Brazil
 - Canada
 - China
