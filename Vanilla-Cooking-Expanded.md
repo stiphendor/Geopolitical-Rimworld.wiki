@@ -1,4 +1,4 @@
-With [Vanilla Cooking Expanded](https://steamcommunity.com/workshop/filedetails/?id=2134308519), you can cook new recipes:
+**With [Vanilla Cooking Expanded](https://steamcommunity.com/workshop/filedetails/?id=2134308519), you can cook new recipes:**
 
 # - Cheeseburger : 
 ![](https://i.imgur.com/HG2EMgr.png)
@@ -47,3 +47,50 @@ Ingredients :
 0,15 Meat raw or cheese or fish raw
 
 0,15 potatoes, or fungus, or onion, or tomatoes, or if you have [Vanilla Plants Expanded - More Plants](https://steamcommunity.com/sharedfiles/filedetails/?id=2748889667) pineapple, or lettuce, or olives
+
+
+
+***
+
+
+**Some traders will also sell products from this mod, here is the list:**
+
+## - Ecologists and Radical Ecologists : 
+
+Agave Nectar
+
+Smokeleaf Butter
+
+Cooked soup fine
+
+## - France : 
+
+Cheese
+
+Cheese Press
+
+Meal gourmet
+
+Simple dessert
+
+Fine dessert
+
+Lavish Dessert
+
+Gourmet dessert
+
+## - Russia : 
+
+Flour
+
+## - Swiss : 
+
+Cheese
+
+Cheese press
+
+Chocolate Syrup
+
+## - Ukraine : 
+
+Flour
