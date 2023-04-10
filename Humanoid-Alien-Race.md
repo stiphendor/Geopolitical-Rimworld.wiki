@@ -6,12 +6,15 @@ With this mod, you will no longer have ''humans'' not differentiated from each o
 
 - Arabic : 
 
+![](https://i.imgur.com/vV3dvMD.png)
+
 - Asian : 
 
 - Caribbean : 
 
 - Caucasian : 
 
+![](https://i.imgur.com/Pjc3FcT.png)
 - Latino : 
 
 All pawns of Geopolitical rimworld factions will be part of these ethnicities, depending on the faction they belong to.
