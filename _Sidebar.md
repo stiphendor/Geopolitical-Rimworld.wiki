@@ -12,6 +12,8 @@
 
 - [Hairs](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Beards-and-Hairs)
 
+- [Humanoid Alien Races](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Humanoid-Alien-Race)
+
 - [Rim war](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Rim-War)
 
 - [Tree chopping speed stat](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Tree-Chopping-Speed-Stat)
