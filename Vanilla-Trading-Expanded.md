@@ -5,6 +5,7 @@ With the mod [Vanilla Trading Expanded](https://steamcommunity.com/sharedfiles/f
 ## Mafia and Yakuzas : 
 
 It is strongly discouraged to do business with these factions unless you have no other choice...
+
 Their fees are clearly abusive, however they will be willing to lend you a lot of money.
 
 -100 Relathionship = 90% Fees
