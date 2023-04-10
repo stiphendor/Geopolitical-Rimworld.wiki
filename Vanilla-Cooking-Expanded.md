@@ -1,6 +1,8 @@
 With [Vanilla Cooking Expanded](https://steamcommunity.com/workshop/filedetails/?id=2134308519), you can cook new recipes:
 
-- Cheeseburger : 
+# - Cheeseburger : 
+
+![](https://i.imgur.com/HG2EMgr.png)
 
 This recipe will be sold by American traders, to cook it yourself you will need to have completed the research ''The American way of life''.
 
@@ -14,7 +16,9 @@ Ingredients :
 
 0,1 Cheese
 
-- Cheese dip : 
+# - Cheese dip : 
+
+![](https://i.imgur.com/dfCIwsl.png)
 
 This recipe will be sold by Swiss traders, to cook it yourself you will need to have completed the research ''The Swiss way of life''.
 
@@ -24,7 +28,9 @@ Ingredients :
 
 0,5 Cheese
 
-- Baguette : 
+# - Baguette : 
+
+![](https://i.imgur.com/PXlpNBK.png)
 
 This recipe will be sold by French traders, to cook it yourself you will need to have completed the research ''The French way of life''.
 
@@ -32,7 +38,9 @@ Ingredients :
 
 0,5 Flour
 
-- Pizza : 
+# - Pizza : 
+
+![](https://i.imgur.com/VJoA5ai.png)
 
 This recipe will be sold by Mafia traders, having not yet created an Italian faction, this recipe does not require additional research for the moment.
 
