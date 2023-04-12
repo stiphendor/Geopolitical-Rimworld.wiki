@@ -24,6 +24,8 @@
 
 - [Sweden](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Sweden)
 
+- [Switzerland](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Switzerland)
+
 # [Mods integration](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Mods-integration)
 
 - [Animal Husbandry Raids](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Animal-Husbandry-Raids-(Continued))
