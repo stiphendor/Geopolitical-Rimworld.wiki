@@ -3,14 +3,23 @@ List of Factions :
 
 Countries :
 - [Australia](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Australia)
+
 - [Brazil](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Brazil)
+
 - [Canada](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Canada)
-- China
-- France
-- Israël
-- Mexico
-- North Korea
-- South Korea
+
+- [China](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/China)
+
+- [France](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/France)
+
+- [Israël](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Isra%C3%ABl)
+
+- [Mexico](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Mexico)
+
+- [North Korea](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/North-Korea)
+
+- [South Korea](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/South-Korea)
+
 - Russia
 - Sweden
 - Switzerland
