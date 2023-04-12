@@ -18,6 +18,8 @@
 
 - [North Korea](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/North-Korea)
 
+- [Russia](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Russia)
+
 - [South Korea](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/South-Korea)
 
 # [Mods integration](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Mods-integration)
