@@ -1,7 +1,7 @@
-List of Factions :
+# List of Factions :
 
 
-Countries :
+## Countries :
 - [Australia](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Australia)
 
 - [Brazil](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Brazil)
@@ -18,25 +18,30 @@ Countries :
 
 - [North Korea](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/North-Korea)
 
+- [Russia](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Russia)
+
 - [South Korea](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/South-Korea)
 
-- Russia
-- Sweden
-- Switzerland
-- United Kingdom
-- Usa
-- Ukraine
+- [Sweden](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Sweden)
 
-Politics :
+- [Switzerland](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Switzerland)
+
+- [United Kingdom](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/United-Kingdom)
+
+- [Usa](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Usa)
+
+- [Ukraine](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ukraine)
+
+## Politics :
 - Ecologists
 
-Religious :
+## Religious :
 - Buddhists monks
 - Christians
 - Muslims
 - Jewish
 
-Extremists :
+## Extremists :
 - Anarchists
 - Anarcho-Communists
 - Anarcho-Feminists
@@ -48,6 +53,6 @@ Extremists :
 - Terrorists Islamists
 - Yellow Vests
 
-Mafias :
+## Mafias :
 - Italians mafiosi
 - Yakuzas
