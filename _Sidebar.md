@@ -18,6 +18,8 @@
 
 - [North Korea](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/North-Korea)
 
+- [South Korea](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/South-Korea)
+
 # [Mods integration](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Mods-integration)
 
 - [Animal Husbandry Raids](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Animal-Husbandry-Raids-(Continued))
