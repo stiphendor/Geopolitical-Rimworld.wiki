@@ -1,0 +1,1 @@
+The mod [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500) is highly recommended to get the full Geopolitical Rimworld experience.
