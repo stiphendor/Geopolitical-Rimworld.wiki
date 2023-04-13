@@ -1,0 +1,1 @@
+The mod [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814) is highly recommended to get the full Geopolitical Rimworld experience.
