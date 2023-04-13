@@ -52,6 +52,16 @@
 
 - [Anarchists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarchists)
 
+- [Anarcho-Communists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarcho-Communists)
+
+- [Anarcho-Feminists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarcho-Feminists)
+
+- [Antifascists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Antifascists)
+
+- [Radical-ecologists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Radical-ecologists)
+
+- [Femen](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Femen)
+
 ## Mafias :
 
 
