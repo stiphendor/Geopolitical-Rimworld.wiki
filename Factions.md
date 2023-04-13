@@ -35,23 +35,36 @@ Geopolitical Rimworld currently contains 32 new factions, here is the list, clic
 - [Ecologists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ecologists)
 
 ## Religious :
-- Buddhists monks
+- [Buddhists Monks](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Buddhists-monks)
+
 - Christians
+
 - Muslims
+
 - Jewish
 
 ## Extremists :
 - Anarchists
+
 - Anarcho-Communists
+
 - Anarcho-Feminists
+
 - Antifascists
+
 - Radical ecologists
+
 - Femen
+
 - Ku Klux Klan
+
 - Skinheads
+
 - Terrorists Islamists
+
 - Yellow Vests
 
 ## Mafias :
 - Italians mafiosi
+
 - Yakuzas
