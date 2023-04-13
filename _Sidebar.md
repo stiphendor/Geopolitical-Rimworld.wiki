@@ -50,6 +50,7 @@
 
 ## Extremists : 
 
+- [Anarchists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarchists)
 
 ## Mafias :
 
