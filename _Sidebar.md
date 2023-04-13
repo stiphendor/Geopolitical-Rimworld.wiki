@@ -67,7 +67,7 @@
 
 - [Vanilla Cooking Expanded](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Vanilla-Cooking-Expanded)
 
-- [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
+- [Vanilla Ideology Expanded - Memes and Structures](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Vanilla-Ideology-Expanded---Memes-and-Structures)
 
 - [Vanilla Trading Expanded](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Vanilla-Trading-Expanded)
 
