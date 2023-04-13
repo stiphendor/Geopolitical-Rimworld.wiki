@@ -7,29 +7,29 @@ Here is the list of factions that use memes from Vanilla Ideology Expanded - Mem
 - Anarchists : Egalitarian and Emancipation
 - Anarcho-Feminists : Egalitarian and Emancipation
 - Anarcho-Communists : Egalitarian and Emancipation
-- Britain : Aristocratic
-- Canada : Egalitarian
-- North Korea : Structure Cult of personality, God emperor and Nationalist
-- South Korea : Elders and Progressive
-- Radical ecologists : Vegan and Violent conversion
 - Antifascists : Egalitarian, Emancipation and Blood court
-- Skinheads : Nationalist and Blood court
-- Ku Klux Klan : Nationalist
+- Britain : Aristocratic
+- Buddhists Monks : Pacifist
+- Buddhists player : Pacifist
+- Canada : Egalitarian
 - Femen : Emancipation
 - France : Egalitarian, Party life and Healthcare
-- Yellow vests : Party life
 - Jews : Trader
+- Ku Klux Klan : Nationalist
 - Mafia : Trader
-- Yakuzas : Structure Shintaoism and Trader
-- Buddhists Monks : Pacifist
+- Multicultural player : Egalitarian
 - Muslims : Exalted Priesthood and elders
+- Muslims player : Exalted Priesthood
+- North Korea : Structure Cult of personality, God emperor and Nationalist
+- Radical ecologists : Vegan and Violent conversion
 - Russia : Nationalist
+- Skinheads : Nationalist and Blood court
+- South Korea : Elders and Progressive
 - Sweden : Egalitarian
 - Switzerland : Republic and Trader
 - Ukraine : Nationalist
-- Buddhists player : Pacifist
-- Multicultural player : Egalitarian
-- Muslims player : Exalted Priesthood
+- Yakuzas : Structure Shintaoism and Trader
+- Yellow vests : Party life
 
 
 Some precepts are also added to the same ones created in geopolitical rimworld:
