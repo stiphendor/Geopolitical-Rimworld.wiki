@@ -49,7 +49,7 @@
 
 # [Mods integration](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Mods-integration)
 
-- [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814)
+- [Alpha Memes](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Alpha-Meme)
 
 - [Animal Husbandry Raids](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Animal-Husbandry-Raids-(Continued))
 
