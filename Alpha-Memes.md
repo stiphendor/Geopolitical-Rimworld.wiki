@@ -6,6 +6,6 @@ Here is the list of factions that use memes from Alpha Memes :
 - Anarcho-Feminists : Structure Atheist
 - Islamist terrorists : Iconoclast and Sadist
 - Femen : Structure Atheist
-- [France](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/France): Artist
-- Israel : Structure Jewish
+- [France : ](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/France) Artist
+- [Israel : ](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Isra%C3%ABl) Structure Jewish
 - Jews : Structure Jewish
