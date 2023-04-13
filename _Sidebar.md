@@ -38,6 +38,9 @@
 
 - [Ecologists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ecologists)
 
+## Religious :
+
+
 ## Extremists : 
 
 
