@@ -49,6 +49,8 @@
 
 # [Mods integration](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Mods-integration)
 
+- [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814)
+
 - [Animal Husbandry Raids](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Animal-Husbandry-Raids-(Continued))
 
 - [Apparels](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Apparels)
@@ -64,6 +66,8 @@
 - [Tree chopping speed stat](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Tree-Chopping-Speed-Stat)
 
 - [Vanilla Cooking Expanded](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Vanilla-Cooking-Expanded)
+
+- [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
 
 - [Vanilla Trading Expanded](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Vanilla-Trading-Expanded)
 
