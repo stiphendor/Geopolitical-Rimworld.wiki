@@ -37,7 +37,7 @@ Geopolitical Rimworld currently contains 32 new factions, here is the list, clic
 ## Religious :
 - [Buddhists Monks](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Buddhists-monks)
 
-- Christians
+- [Christians](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Christians)
 
 - Muslims
 
