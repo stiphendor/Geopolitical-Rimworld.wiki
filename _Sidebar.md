@@ -42,6 +42,8 @@
 
 - [Buddhists Monks](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Buddhists-monks)
 
+- [Christians](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Christians)
+
 ## Extremists : 
 
 
