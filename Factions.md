@@ -32,7 +32,7 @@ Geopolitical Rimworld currently contains 32 new factions, here is the list, clic
 - [Ukraine](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ukraine)
 
 ## Politics :
-- Ecologists
+- [Ecologists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ecologists)
 
 ## Religious :
 - Buddhists monks
