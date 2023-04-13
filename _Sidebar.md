@@ -46,6 +46,8 @@
 
 - [Muslims](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Muslims)
 
+- [Jews](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Jews)
+
 ## Extremists : 
 
 
