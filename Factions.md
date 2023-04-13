@@ -44,17 +44,17 @@ Geopolitical Rimworld currently contains 32 new factions, here is the list, clic
 - [Jews](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Jews)
 
 ## Extremists :
-- Anarchists
+- [Anarchists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarchists)
 
-- Anarcho-Communists
+- [Anarcho-Communists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarcho-Communists)
 
-- Anarcho-Feminists
+- [Anarcho-Feminists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarcho-Feminists)
 
-- Antifascists
+- [Antifascists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Antifascists)
 
-- Radical ecologists
+- [Radical-ecologists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Radical-ecologists)
 
-- Femen
+- [Femen](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Femen)
 
 - Ku Klux Klan
 
