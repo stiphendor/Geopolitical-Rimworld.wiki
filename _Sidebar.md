@@ -34,7 +34,14 @@
 
 - [Ukraine](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ukraine)
 
+## Politics : 
+
 - [Ecologists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ecologists)
+
+## Extremists : 
+
+
+
 
 # [Mods integration](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Mods-integration)
 
