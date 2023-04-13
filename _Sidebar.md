@@ -40,6 +40,7 @@
 
 ## Religious :
 
+- [Buddhists Monks](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Buddhists-monks)
 
 ## Extremists : 
 
