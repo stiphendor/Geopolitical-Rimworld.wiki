@@ -57,6 +57,8 @@
 
 - [Humanoid Alien Races](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Humanoid-Alien-Race)
 
+- [Items sold by traders](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Items-sold-by-traders)
+
 - [Rim war](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Rim-War)
 
 - [Tree chopping speed stat](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Tree-Chopping-Speed-Stat)
