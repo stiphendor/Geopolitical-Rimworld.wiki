@@ -44,6 +44,7 @@
 ## Extremists : 
 
 
+## Mafias :
 
 
 # [Mods integration](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Mods-integration)
