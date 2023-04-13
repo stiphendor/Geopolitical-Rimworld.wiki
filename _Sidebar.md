@@ -44,6 +44,8 @@
 
 - [Christians](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Christians)
 
+- [Muslims](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Muslims)
+
 ## Extremists : 
 
 
