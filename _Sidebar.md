@@ -62,7 +62,19 @@
 
 - [Femen](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Femen)
 
+- [Ku Klux Klan](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ku-Klux-Klan)
+
+- [Skinheads](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Skinheads)
+
+- [Terrorists Islamists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Terrorists-Islamists)
+
+- [Yellow Vests](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Yellow-Vests)
+
 ## Mafias :
+
+- [Italians mafiosi](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Italians-mafiosi)
+
+- [Yakuzas](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Yakuzas)
 
 
 # [Mods integration](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Mods-integration)
