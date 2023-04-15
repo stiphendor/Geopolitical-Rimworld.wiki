@@ -194,7 +194,7 @@ The mechanoid components added by this mod can be found in the following bases a
 
 - [France](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/France)
 
-- [Usa](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Usa) : Soda, Whiskey, Cigars, Cigarettes
+- [Usa](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Usa)
 
 
 ## [Vanilla Factions Expanded - Medieval](https://steamcommunity.com/sharedfiles/filedetails/?id=2023513450) : 
