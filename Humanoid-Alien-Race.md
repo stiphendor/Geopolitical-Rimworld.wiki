@@ -1,5 +1,7 @@
 [Humanoid Alien Races](https://steamcommunity.com/workshop/filedetails/?id=839005762) is strongly recommended to enjoy geopolitical rimworld in the best conditions.
 
+![](https://steamuserimages-a.akamaihd.net/ugc/1824515621608894853/5AE15295349EE9518F044869E3E60F4D4521D3BB/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+
 With this mod, you will no longer have ''humans'' not differentiated from each other, but different ethnicities, here they are:
 
 - Africans : 
