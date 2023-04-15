@@ -66,7 +66,7 @@
 
 - [Skinheads](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Skinheads)
 
-- [Terrorists Islamists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Terrorists-Islamists)
+- [Terrorists Islamists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Islamists-Terrorists)
 
 - [Yellow Vests](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Yellow-Vests)
 
