@@ -4,37 +4,66 @@ The mod [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunit
 
 Here is the list of factions that use memes from Vanilla Ideology Expanded - Memes and Structures :
 
-- Anarchists : Egalitarian and Emancipation
-- Anarcho-Feminists : Egalitarian and Emancipation
-- Anarcho-Communists : Egalitarian and Emancipation
-- Antifascists : Egalitarian, Emancipation and Blood court
-- Britain : Aristocratic
-- Buddhists Monks : Pacifist
+- [Anarchists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarchists) Egalitarian and Emancipation
+
+- [Anarcho-Communists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarcho-Communists) Egalitarian and Emancipation
+
+- [Anarcho-Feminists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarcho-Feminists) Egalitarian and Emancipation
+
+- [Antifascists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Antifascists) Egalitarian, Emancipation and Blood court
+
+- [Buddhists Monks :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Buddhists-monks) Pacifist
+
 - Buddhists player : Pacifist
-- Canada : Egalitarian
-- Femen : Emancipation
-- France : Egalitarian, Party life and Healthcare
-- Jews : Trader
-- Ku Klux Klan : Nationalist
-- Mafia : Trader
+
+- [Canada :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Canada) Egalitarian
+
+- [Femen :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Femen) Emancipation
+
+- [France :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/France) Egalitarian, Party life and Healthcare
+
+- [Italians mafiosi :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Italians-mafiosi) Trader
+
+- [Jews :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Jews) Trader
+
+- [Ku Klux Klan :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ku-Klux-Klan) Nationalist
+
 - Multicultural player : Egalitarian
-- Muslims : Exalted Priesthood and elders
+
+- [Muslims :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Muslims) Exalted Priesthood and elders
+
 - Muslims player : Exalted Priesthood
-- North Korea : Structure Cult of personality, God emperor and Nationalist
-- Radical ecologists : Vegan and Violent conversion
-- Russia : Nationalist
-- Skinheads : Nationalist and Blood court
-- South Korea : Elders and Progressive
-- Sweden : Egalitarian
-- Switzerland : Republic and Trader
-- Ukraine : Nationalist
-- Yakuzas : Structure Shintaoism and Trader
-- Yellow vests : Party life
+
+- [North Korea :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/North-Korea) Structure Cult of personality, God emperor and Nationalist
+
+- [Radical-ecologists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Radical-ecologists) Vegan and Violent conversion
+
+- [Russia :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Russia) Nationalist
+
+- [Skinheads :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Skinheads) Nationalist and Blood court
+
+- [South Korea :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/South-Korea) Elders and Progressive
+
+- [Sweden :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Sweden) Egalitarian
+
+- [Switzerland :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Switzerland) Republic and Trader
+
+- [Ukraine :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ukraine) Nationalist
+
+- [United Kingdom :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/United-Kingdom) Aristocratic
+
+- [Yakuzas :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Yakuzas) Structure Shintaoism and Trader
+
+- [Yellow Vests :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Yellow-Vests) Party life
+
 
 
 Some precepts are also added to the same ones created in geopolitical rimworld:
 
 - Buddhism meme : Elders respected, leader moralist, pain don't care, raiding abhorrent and recreation disapproved
+
 - Christian meme : Apostaty Despicable, Alcohol desired and violence disapproved
+
 - Islam meme : Apostaty Despicable and Alcohol prohibited
+
 - Judaism meme : Proselytizing never, Apostasy Despicable and Violence Disapproved
