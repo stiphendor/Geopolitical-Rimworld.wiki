@@ -2,10 +2,16 @@ The mod [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=266
 
 Here is the list of factions that use memes from Alpha Memes :
 
-- Anarchists : Structure Atheist
+- [Anarchists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarchists): Structure Atheist
+
 - Anarcho-Feminists : Structure Atheist
-- Islamist terrorists : Iconoclast and Sadist
-- Femen : Structure Atheist
+
+- [Islamists terrorists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Islamists-Terrorists) : Iconoclast and Sadist
+
+- [Femen](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Femen) : Structure Atheist
+
 - [France :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/France) Artist
+
 - [Israel :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Isra%C3%ABl) Structure Jewish
-- Jews : Structure Jewish
+
+- [Jews](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Jews): Structure Jewish
