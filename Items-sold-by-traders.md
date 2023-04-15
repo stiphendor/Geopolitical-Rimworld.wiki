@@ -107,7 +107,7 @@ Paintings and easel added by this mod are sold in the bases and caravans of the 
 
 Cameras added by this mod are sold in the bases and caravans of the following factions:
 
-- [Israel](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Isra%C3%ABl) : Avocados, mangoes
+- [Israel](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Isra%C3%ABl)
 
 
 
