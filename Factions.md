@@ -56,11 +56,11 @@ Geopolitical Rimworld currently contains 32 new factions, here is the list, clic
 
 - [Femen](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Femen)
 
+- [Islamists terrorists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Islamists-Terrorists)
+
 - [Ku Klux Klan](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ku-Klux-Klan)
 
 - [Skinheads](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Skinheads)
-
-- [Terrorists Islamists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Terrorists-Islamists)
 
 - [Yellow Vests](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Yellow-Vests)
 
