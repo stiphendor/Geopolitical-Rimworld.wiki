@@ -1,3 +1,5 @@
+![](https://steamuserimages-a.akamaihd.net/ugc/1885344749617195160/E45660FD013ED35E5E973CDE54AFCC896564AC89/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+
 **With [Vanilla Cooking Expanded](https://steamcommunity.com/workshop/filedetails/?id=2134308519), you can cook new recipes:**
 
 # - Cheeseburger : 
