@@ -30,7 +30,7 @@ Remedies added by this mod can be found in the following faction's bases and car
 
 - [United Kingdom](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/United-Kingdom)
 
-- [Usa](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Usa) : Soda, Whiskey, Cigars, Cigarettes
+- [Usa](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Usa)
 
 
 
