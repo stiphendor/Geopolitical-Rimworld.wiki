@@ -1,1 +1,1 @@
-Buddhists monks
+![](https://i.imgur.com/R8gOnzX.png)
