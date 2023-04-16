@@ -1,1 +1,1 @@
-Ku Klux Klan
+![](https://i.imgur.com/2pbWwHR.png)
