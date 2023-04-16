@@ -12,6 +12,8 @@ With this mod, you will no longer have ''humans'' not differentiated from each o
 
 - Asian : 
 
+![](https://i.imgur.com/1e9rUGy.png)
+
 - Caribbean : 
 
 - Caucasian : 
