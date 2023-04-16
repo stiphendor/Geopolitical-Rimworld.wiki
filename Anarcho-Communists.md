@@ -1,1 +1,1 @@
-Anarcho-Communists
+![](https://i.imgur.com/csJYLRP.png)
