@@ -1,1 +1,1 @@
-Anarchists
+![](https://i.imgur.com/S2dADsq.png)
