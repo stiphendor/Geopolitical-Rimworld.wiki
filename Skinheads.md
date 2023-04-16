@@ -1,1 +1,1 @@
-Skinheads
+![](https://i.imgur.com/axsF1aO.png)
