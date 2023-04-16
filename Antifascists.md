@@ -1,1 +1,1 @@
-Antifascists
+![](https://i.imgur.com/IXu5bHy.png)
