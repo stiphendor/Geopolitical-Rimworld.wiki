@@ -1,6 +1,6 @@
 Geopolitical rimworld was designed as a content ''aggregator'' mod, so many patches have been created to allow other mods to improve your experience in Geopolitical Rimworld.
 
-Some mods are highly recommended to benefit from the overall experience of geopolitical rimworld :
+These mods are highly recommended to benefit from the overall experience of geopolitical rimworld :
 
 - [Humanoid Alien Races](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Humanoid-Alien-Race)
 
@@ -8,3 +8,23 @@ Some mods are highly recommended to benefit from the overall experience of geopo
 
 - [Alpha Memes](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Alpha-Memes)
 
+
+These mods have been specially patched to add content to geopolitical rimworld :
+
+- [Animal Husbandry Raids](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Animal-Husbandry-Raids-(Continued))
+
+- [Apparels](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Apparels)
+
+- [Hairs](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Beards-and-Hairs)
+
+- [Items sold by traders](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Items-sold-by-traders)
+
+- [Rim war](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Rim-War)
+
+- [Tree chopping speed stat](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Tree-Chopping-Speed-Stat)
+
+- [Vanilla Cooking Expanded](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Vanilla-Cooking-Expanded)
+
+- [Vanilla Trading Expanded](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Vanilla-Trading-Expanded)
+
+- [Weapons](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Weapons)
