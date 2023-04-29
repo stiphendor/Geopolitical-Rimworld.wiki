@@ -79,6 +79,8 @@
 
 # [Mods integration](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Mods-integration)
 
+- Alexis Popcorn's Mods
+
 - [Alpha Memes](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Alpha-Memes)
 
 - [Animal Husbandry Raids](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Animal-Husbandry-Raids-(Continued))
@@ -90,6 +92,8 @@
 - [Humanoid Alien Races](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Humanoid-Alien-Race)
 
 - [Items sold by traders](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Items-sold-by-traders)
+
+- Political Compass - Mort's Ideologies
 
 - [Rim war](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Rim-War)
 
