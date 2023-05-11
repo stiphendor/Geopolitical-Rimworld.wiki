@@ -79,11 +79,13 @@
 
 # [Mods integration](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Mods-integration)
 
-- Alexis Popcorn's Mods
-
 - [Alpha Memes](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Alpha-Memes)
 
 - [Animal Husbandry Raids](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Animal-Husbandry-Raids-(Continued))
+
+- [AP Slaveholding](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/%5BAP%5D-Slaveholding)
+
+- [AP Enslavement Precept](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/%5BAP%5D-Enslavement-Precept)
 
 - [Apparels](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Apparels)
 
@@ -93,7 +95,7 @@
 
 - [Items sold by traders](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Items-sold-by-traders)
 
-- Political Compass - Mort's Ideologies
+- [Political Compass - Mort's Ideologies](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Political-Compass---Mort's-Ideologies)
 
 - [Rim war](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Rim-War)
 
