@@ -1,7 +1,5 @@
 Geopolitical Rimworld currently contains 32 new factions, here is the list, click on their name to see the details of each faction :
 
-## Countries :
-
 ![](https://i.imgur.com/dpTYFBu.png)
 
 - [Australia](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Australia)
@@ -37,7 +35,7 @@ Geopolitical Rimworld currently contains 32 new factions, here is the list, clic
 ## Politics :
 - [Ecologists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ecologists)
 
-## Religious :
+![](https://i.imgur.com/O8LBKhS.png)
 - [Buddhists Monks](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Buddhists-monks)
 
 - [Christians](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Christians)
@@ -46,7 +44,7 @@ Geopolitical Rimworld currently contains 32 new factions, here is the list, clic
 
 - [Jews](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Jews)
 
-## Extremists :
+![](https://i.imgur.com/wfpsXYb.png)
 - [Anarchists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarchists)
 
 - [Anarcho-Communists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarcho-Communists)
@@ -67,7 +65,7 @@ Geopolitical Rimworld currently contains 32 new factions, here is the list, clic
 
 - [Yellow Vests](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Yellow-Vests)
 
-## Mafias :
+[## Mafias :](https://i.imgur.com/DbU5C47.png)
 - [Italians mafiosi](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Italians-mafiosi)
 
 - [Yakuzas](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Yakuzas)
