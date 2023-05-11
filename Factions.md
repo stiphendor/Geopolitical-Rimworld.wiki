@@ -1,8 +1,7 @@
 Geopolitical Rimworld currently contains 32 new factions, here is the list, click on their name to see the details of each faction :
 
 
-![](https://i.imgur.com/0l5zeOH.png)
-![](https://i.imgur.com/dpTYFBu.png)
+![](https://i.imgur.com/0l5zeOH.png)![](https://i.imgur.com/dpTYFBu.png)
 
 - [Australia](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Australia)
 
