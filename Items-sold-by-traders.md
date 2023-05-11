@@ -48,7 +48,7 @@ The food added by this mod can be found in the following faction's bases and car
 
 Slot machines added by this mod can be found in the following faction's bases and caravans :
 
-- [Italians mafiosi](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Italians-mafiosi) : All kinds of drinks
+- [Italians mafiosi](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Italians-mafiosi)
 
 
 
