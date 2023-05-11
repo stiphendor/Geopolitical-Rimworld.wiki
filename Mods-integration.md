@@ -10,11 +10,13 @@ These mods are highly recommended to benefit from the overall experience of geop
 
 - [Alpha Memes](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Alpha-Memes)
 
-![](https://imgur.com/mn6GGPa)
+![](https://imgur.com/mn6GGPa.png)
 These mods add memes or precepts to certain factions
 
 - [AP Slaveholding](https://steamcommunity.com/sharedfiles/filedetails/?id=2928105773)
+
 - [AP Enslavement Precept](https://steamcommunity.com/sharedfiles/filedetails/?id=2899733890)
+
 - [Political Compass - Mort's Ideologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2932322843)
 
 ![](https://i.imgur.com/VsoA5uv.png)
