@@ -1,7 +1,7 @@
 Geopolitical rimworld was originally thought of as a content ''aggregator'' mod, so many patches have been created to allow other mods to improve your experience in Geopolitical Rimworld.
 
 
-![](https://i.imgur.com/KbewUK1.png)
+![](https://i.imgur.com/fB8xmay.png)
 These mods are highly recommended to benefit from the overall experience of geopolitical rimworld :
 
 - [Humanoid Alien Races](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Humanoid-Alien-Race)
@@ -10,7 +10,7 @@ These mods are highly recommended to benefit from the overall experience of geop
 
 - [Alpha Memes](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Alpha-Memes)
 
-![](https://imgur.com/mn6GGPa.png)
+![](https://i.imgur.com/BiJImed.png)
 These mods add memes or precepts to certain factions
 
 - [AP Slaveholding](https://steamcommunity.com/sharedfiles/filedetails/?id=2928105773)
@@ -19,7 +19,7 @@ These mods add memes or precepts to certain factions
 
 - [Political Compass - Mort's Ideologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2932322843)
 
-![](https://i.imgur.com/VsoA5uv.png)
+![](https://i.imgur.com/k02RNOh.png)
 These mods have been specially patched to add content to geopolitical rimworld :
 
 - [Animal Husbandry Raids](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Animal-Husbandry-Raids-(Continued))
