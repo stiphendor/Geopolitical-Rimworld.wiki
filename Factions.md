@@ -70,6 +70,7 @@ Geopolitical Rimworld currently contains 32 new factions, here is the list, clic
 
 - [Yellow Vests](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Yellow-Vests)
 
+![](https://i.imgur.com/lq0D1dF.png)
 ![](https://i.imgur.com/DbU5C47.png)
 - [Italians mafiosi](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Italians-mafiosi)
 
