@@ -5,9 +5,6 @@
 
 ![](https://i.imgur.com/DuASsuI.png)
 
-![](https://i.imgur.com/x9o8Dwg.png)
-
-
 
 ![](https://i.imgur.com/yi1fUYG.png)
 
