@@ -1,0 +1,1 @@
+Political Compass - Mort's Ideologies
