@@ -1,5 +1,7 @@
 Geopolitical Rimworld currently contains 32 new factions, here is the list, click on their name to see the details of each faction :
 
+
+![](https://i.imgur.com/0l5zeOH.png)
 ![](https://i.imgur.com/dpTYFBu.png)
 
 - [Australia](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Australia)
@@ -32,9 +34,11 @@ Geopolitical Rimworld currently contains 32 new factions, here is the list, clic
 
 - [Ukraine](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ukraine)
 
-## Politics :
+![](https://i.imgur.com/wg6wwT9.png)
 - [Ecologists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ecologists)
 
+
+![](https://i.imgur.com/c3x19GX.png)
 ![](https://i.imgur.com/O8LBKhS.png)
 - [Buddhists Monks](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Buddhists-monks)
 
@@ -44,6 +48,7 @@ Geopolitical Rimworld currently contains 32 new factions, here is the list, clic
 
 - [Jews](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Jews)
 
+![](https://i.imgur.com/ugZjgjq.png)
 ![](https://i.imgur.com/wfpsXYb.png)
 - [Anarchists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarchists)
 
