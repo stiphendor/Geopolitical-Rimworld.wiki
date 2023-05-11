@@ -4,8 +4,6 @@ The mod [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=266
 
 Here is the list of factions that use memes from Alpha Memes :
 
-![](https://i.imgur.com/W7ToYxi.png)
-
 - [Anarchists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarchists) Structure Atheist
 
 - [Anarcho-Feminists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarcho-Feminists) Structure Atheist
