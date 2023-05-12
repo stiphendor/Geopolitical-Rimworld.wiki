@@ -37,17 +37,28 @@ Play with [Humanoid Alien Races](https://steamcommunity.com/workshop/filedetails
 
 - Buddhists Monks : 
 
-You start with 3 Buddhist monks, little money, vegetarian meals and medicinal herbs
+You start with 3 Buddhist monks, 200 silver, 50 vegetarian meals, 50 medicinal herbs
+
+Your weapons will be a Gun, a Qiang, a Wingchun
 
 Your pet will be a Yak, and a Panda if you have [Vanilla Animals Expanded — Endangered](https://steamcommunity.com/sharedfiles/filedetails/?id=2366589898)
 
 
 - Multicultural faction : 
 
+You start with 3 pawns of different ethnicities, same silver, meals, components and medicine than vanilla scenario
+
+Your weapons will be an autopistol, a baseball bat and a hammer
 
 
 - Muslims : 
 
-You start with 3 Muslims, the same items as the vanilla scenario, more some researchs (Ground penetration scanner and biofuel refining)
+You start with 3 Muslims, same silver, meals, components and medicine than vanilla scenario
+
+You start with Ground penetration scanner and biofuel refining researchs
+
+You start with some apparels, kufi, hudjab, djellaba, sleeveless vest
+
+Your weapons will be a Makarov, an AK47, and an oriental Knife
 
 Your pets will be a sheep and a dromedary
