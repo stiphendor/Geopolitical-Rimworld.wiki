@@ -31,7 +31,7 @@ If you disable vanilla factions, then you shouldn't have vanilla humans anymore.
 With the "Xenophilia" and "Xenophobia" memes included in the [Humanoid Alien Races](https://steamcommunity.com/workshop/filedetails/?id=839005762) mod, some pawns will be racist, and others will appreciate being in the presence of people of a different ethnicity than their own.
 
 
-## Scenarios : 
+![](https://i.imgur.com/r21BXjk.png)
 
 Play with [Humanoid Alien Races](https://steamcommunity.com/workshop/filedetails/?id=839005762) unlocks new scenarios, here is the list:
 
