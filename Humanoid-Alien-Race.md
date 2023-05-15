@@ -36,7 +36,6 @@ With the "Xenophilia" and "Xenophobia" memes included in the [Humanoid Alien Rac
 
 Play with [Humanoid Alien Races](https://steamcommunity.com/workshop/filedetails/?id=839005762) unlocks new scenarios, here is the list:
 
-![](https://i.imgur.com/mCEV6m4.png)
 - Buddhists Monks : 
 
 You start with 3 Buddhist monks, 200 silver, 50 vegetarian meals, 50 medicinal herbs
