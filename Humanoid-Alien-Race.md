@@ -4,7 +4,7 @@
 
 With this mod, you will no longer have ''humans'' not differentiated from each other, but different ethnicities, here they are:
 
-- Africans : 
+- African : 
 ![](https://i.imgur.com/zoHfrzx.png)
 
 - Arabic : 
