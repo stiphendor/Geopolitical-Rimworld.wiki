@@ -5,21 +5,22 @@
 With this mod, you will no longer have ''humans'' not differentiated from each other, but different ethnicities, here they are:
 
 - Africans : 
+![](https://i.imgur.com/zoHfrzx.png)
 
 - Arabic : 
-
-![](https://i.imgur.com/vV3dvMD.png)
+![](https://i.imgur.com/04tMLWv.png)
 
 - Asian : 
-
-![](https://i.imgur.com/1e9rUGy.png)
+![](https://i.imgur.com/RV1BRIi.png)
 
 - Caribbean : 
+![](https://i.imgur.com/DUyq4JS.png)
 
 - Caucasian : 
+![](https://i.imgur.com/vD1mrq6.png)
 
-![](https://i.imgur.com/Pjc3FcT.png)
 - Latino : 
+![](https://i.imgur.com/dqXYN8g.png)
 
 All pawns of Geopolitical rimworld factions will be part of these ethnicities, depending on the faction they belong to.
 
