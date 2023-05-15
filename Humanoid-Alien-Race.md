@@ -31,14 +31,12 @@ If you disable vanilla factions, then you shouldn't have vanilla humans anymore.
 With the "Xenophilia" and "Xenophobia" memes included in the [Humanoid Alien Races](https://steamcommunity.com/workshop/filedetails/?id=839005762) mod, some pawns will be racist, and others will appreciate being in the presence of people of a different ethnicity than their own.
 
 
-
-
-
+![](https://i.imgur.com/mCEV6m4.png)
 ![](https://i.imgur.com/r21BXjk.png)
 
 Play with [Humanoid Alien Races](https://steamcommunity.com/workshop/filedetails/?id=839005762) unlocks new scenarios, here is the list:
 
-
+![](https://i.imgur.com/mCEV6m4.png)
 - Buddhists Monks : 
 
 You start with 3 Buddhist monks, 200 silver, 50 vegetarian meals, 50 medicinal herbs
@@ -47,14 +45,14 @@ Your weapons will be a Gun, a Qiang, a Wingchun
 
 Your pet will be a Yak, and a Panda if you have [Vanilla Animals Expanded — Endangered](https://steamcommunity.com/sharedfiles/filedetails/?id=2366589898)
 
-
+![](https://i.imgur.com/mCEV6m4.png)
 - Multicultural faction : 
 
 You start with 3 pawns of different ethnicities, same silver, meals, components and medicine than vanilla scenario
 
 Your weapons will be an autopistol, a baseball bat and a hammer
 
-
+![](https://i.imgur.com/mCEV6m4.png)
 - Muslims : 
 
 You start with 3 Muslims, same silver, meals, components and medicine than vanilla scenario
