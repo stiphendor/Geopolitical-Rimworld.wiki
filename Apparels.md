@@ -1,5 +1,14 @@
 Some clothes from some mods will appear on Geopolitical Rimworld's pawns, here is the list:
 
+## [Erin's Cottage Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=2977561141)
+
+- The Cottage hat and the cottage sweater will appear on Ecologist pawns.
+- The cottage sweater will only be made from wool and fabrics, no more leather or fur.
+
+## [Tribal Warrior Set!](https://steamcommunity.com/sharedfiles/filedetails/?id=2401466559)
+
+- The woven cap and woven mantle will appear on Ecologist pawns.
+
 ## [Vanilla Apparel Expanded](https://steamcommunity.com/sharedfiles/filedetails/?l=dutch&id=1814987817)
 
 - The casual tshirt, short, skirt, overalls, jeans, tanktop, blouse and tunic will appear on Ecologist pawns.
@@ -7,7 +16,3 @@ Some clothes from some mods will appear on Geopolitical Rimworld's pawns, here i
 - The casual tshirt and tanktop will appear on Usa civil pawns.
 
 - The trousers and shirt and tie will appear on Mafa pawns.
-
-## [Tribal Warrior Set!](https://steamcommunity.com/sharedfiles/filedetails/?id=2401466559)
-
-- The woven cap and woven mantle will appear on Ecologist pawns.
