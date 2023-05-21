@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/XKTsuxc.png)
 
 ![](https://i.imgur.com/BJyAu2K.png)
-
+![](https://i.imgur.com/DJh2EPT.png)
 
 ![](https://i.imgur.com/DuASsuI.png)
 Femen pawns are naked
