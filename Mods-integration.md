@@ -15,7 +15,7 @@ These mods add memes or precepts to certain factions
 
 - [AP Slaveholding](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/%5BAP%5D-Slaveholding)
 
-- [AP Enslavement Precept](https://steamcommunity.com/sharedfiles/filedetails/?id=2899733890)
+- [AP Enslavement Precept](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/%5BAP%5D-Enslavement-Precept)
 
 - [Political Compass - Mort's Ideologies](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Political-Compass---Mort's-Ideologies)
 
