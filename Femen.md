@@ -4,7 +4,7 @@
 
 
 ![](https://i.imgur.com/DuASsuI.png)
-
+Femen pawns are naked
 
 ![](https://i.imgur.com/yi1fUYG.png)
 
