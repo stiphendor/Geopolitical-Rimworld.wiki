@@ -77,6 +77,12 @@
 - [Yakuzas](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Yakuzas)
 
 
+# [Backstories](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Backstories)
+
+# [Food](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Food)
+
+# [Memes](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Memes)
+
 # [Mods integration](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Mods-integration)
 
 - [Alpha Memes](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Alpha-Memes)
