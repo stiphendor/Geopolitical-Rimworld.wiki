@@ -15,3 +15,5 @@ Femen pawns are naked
 ![](https://i.imgur.com/wQKSlQF.png)
 
 ![](https://i.imgur.com/WotPvqr.png)
+![](https://i.imgur.com/8Fj3quI.png)
+![](https://i.imgur.com/dv5FII2.png)
