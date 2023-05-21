@@ -3,7 +3,7 @@
 ![](https://i.imgur.com/BJyAu2K.png)
 ![](https://i.imgur.com/ZAnLSZ2.png)
 * Blood Court meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
-
+* Nationaliste meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
 
 ![](https://i.imgur.com/DuASsuI.png)
 ![](https://i.imgur.com/nV7789q.png)
