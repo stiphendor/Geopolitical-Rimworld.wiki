@@ -20,7 +20,7 @@ Here is the list of factions that use memes from Vanilla Ideology Expanded - Mem
 
 - [Femen :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Femen) Emancipation
 
-- [France :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/France) Egalitarian, Party life and Healthcare
+- [France :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/France) Party life and Healthcare
 
 - [Italians mafiosi :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Italians-mafiosi) Trader
 
