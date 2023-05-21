@@ -2,6 +2,8 @@
 
 ![](https://i.imgur.com/BJyAu2K.png)
 ![](https://i.imgur.com/bpRGuZ9.png)
+* Sadist meme requires [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814)
+* Iconoclast meme requires [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814)
 
 ![](https://i.imgur.com/DuASsuI.png)
 
