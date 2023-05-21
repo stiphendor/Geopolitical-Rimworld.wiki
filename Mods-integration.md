@@ -34,8 +34,6 @@ These mods have been specially patched to add content to geopolitical rimworld :
 
 - [Tree chopping speed stat](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Tree-Chopping-Speed-Stat)
 
-- [Vanilla Cooking Expanded](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Vanilla-Cooking-Expanded)
-
 - [Vanilla Trading Expanded](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Vanilla-Trading-Expanded)
 
 - [Weapons](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Weapons)
