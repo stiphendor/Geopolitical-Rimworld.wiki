@@ -8,6 +8,6 @@ Welcome to the Geopolitical Rimworld wiki!
 
 [![](https://i.imgur.com/W4ctPnI.png)](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Food)
 
-[![](https://i.imgur.com/BJyAu2K.png)]
+[![](https://i.imgur.com/BJyAu2K.png)](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Memes)
 
 [![](https://i.imgur.com/ClBMk4r.png)](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Mods-integration)
