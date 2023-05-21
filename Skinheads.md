@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/BJyAu2K.png)
 ![](https://i.imgur.com/ZAnLSZ2.png)
-* Xenophobia meme requires [Humanoid Alien Races](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Humanoid-Alien-Race)
+* Xenophobia meme requires [Humanoid Alien Races](https://steamcommunity.com/workshop/filedetails/?id=839005762)
 * Blood Court meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
 * Nationaliste meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
 
