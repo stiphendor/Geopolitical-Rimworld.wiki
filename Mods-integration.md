@@ -13,7 +13,7 @@ These mods are highly recommended to benefit from the overall experience of geop
 ![](https://i.imgur.com/BiJImed.png)
 These mods add memes or precepts to certain factions
 
-- [AP Slaveholding](https://steamcommunity.com/sharedfiles/filedetails/?id=2928105773)
+- [AP Slaveholding](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/%5BAP%5D-Slaveholding)
 
 - [AP Enslavement Precept](https://steamcommunity.com/sharedfiles/filedetails/?id=2899733890)
 
