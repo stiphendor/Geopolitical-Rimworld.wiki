@@ -17,7 +17,7 @@ These mods add memes or precepts to certain factions
 
 - [AP Enslavement Precept](https://steamcommunity.com/sharedfiles/filedetails/?id=2899733890)
 
-- [Political Compass - Mort's Ideologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2932322843)
+- [Political Compass - Mort's Ideologies](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Political-Compass---Mort's-Ideologies)
 
 ![](https://i.imgur.com/k02RNOh.png)
 These mods have been specially patched to add content to geopolitical rimworld :
