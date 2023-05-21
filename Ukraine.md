@@ -2,6 +2,8 @@
 
 ![](https://i.imgur.com/BJyAu2K.png)
 ![](https://i.imgur.com/6UGPyBp.png)
+* Nationaliste meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
+
 
 ![](https://i.imgur.com/DuASsuI.png)
 ![](https://i.imgur.com/wrZ9gW6.png)
