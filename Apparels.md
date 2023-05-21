@@ -15,4 +15,4 @@ Some clothes from some mods will appear on Geopolitical Rimworld's pawns, here i
 
 - The casual tshirt and tanktop will appear on Usa civil pawns.
 
-- The trousers and shirt and tie will appear on Mafa pawns.
+- The trousers and shirt and tie will appear on Mafia pawns.
