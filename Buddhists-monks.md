@@ -3,6 +3,7 @@
 ![](https://i.imgur.com/BJyAu2K.png)
 ![](https://i.imgur.com/TFs46T8.png)
 * Exalted Priesthood meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
+* Wealth equality meme requires [Political Compass - Mort's Ideologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2932322843)
 
 ![](https://i.imgur.com/DuASsuI.png)
 ![](https://i.imgur.com/Twzx5tc.png)
