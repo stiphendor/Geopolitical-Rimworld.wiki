@@ -3,6 +3,8 @@
 
 ![](https://i.imgur.com/BJyAu2K.png)
 ![](https://i.imgur.com/6rOZUi8.png)
+* Xenophilia meme requires [Humanoid Alien Races](https://steamcommunity.com/workshop/filedetails/?id=839005762)
+
 
 ![](https://i.imgur.com/DuASsuI.png)
 ![](https://i.imgur.com/m9BQjU0.png)
