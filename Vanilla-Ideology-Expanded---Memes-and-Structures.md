@@ -24,7 +24,7 @@ Here is the list of factions that use memes from Vanilla Ideology Expanded - Mem
 
 - [Italians mafiosi :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Italians-mafiosi) Trader
 
-- [Jews :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Jews) Trader
+- [Jews :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Jews) Exalted Priesthood and Trader
 
 - [Ku Klux Klan :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ku-Klux-Klan) Nationalist
 
