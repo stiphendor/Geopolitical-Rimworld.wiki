@@ -107,8 +107,6 @@
 
 - [Tree chopping speed stat](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Tree-Chopping-Speed-Stat)
 
-- [Vanilla Cooking Expanded](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Vanilla-Cooking-Expanded)
-
 - [Vanilla Ideology Expanded - Memes and Structures](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Vanilla-Ideology-Expanded---Memes-and-Structures)
 
 - [Vanilla Trading Expanded](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Vanilla-Trading-Expanded)
