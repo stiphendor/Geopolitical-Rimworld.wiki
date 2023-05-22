@@ -6,6 +6,8 @@
 * Aristocratic meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
 
 ![](https://i.imgur.com/DuASsuI.png)
+![](https://i.imgur.com/0wNBeAW.png)
+![](https://i.imgur.com/qdkyxou.png)
 
 ![](https://i.imgur.com/J51wkz7.png)
 ![](https://i.imgur.com/RVtF83d.png)
