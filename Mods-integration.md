@@ -24,7 +24,7 @@ These mods have been specially patched to add content to geopolitical rimworld :
 
 - [Animal Husbandry Raids](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Animal-Husbandry-Raids-(Continued))
 
-- [Apparels](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Apparels)
+- [Apparels](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Apparels---Mods-integration)
 
 - [Hairs](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Beards-and-Hairs)
 
