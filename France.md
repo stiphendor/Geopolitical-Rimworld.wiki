@@ -8,9 +8,11 @@
 * Artist meme requires [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814)
 * Liberty meme requires [Political Compass - Mort's Ideologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2932322843)
 
-
 ![](https://i.imgur.com/DuASsuI.png)
 ![](https://i.imgur.com/UniQAW9.png)
+
+![](https://i.imgur.com/J51wkz7.png)
+![](https://i.imgur.com/a0zB5KS.png)
 
 ![](https://i.imgur.com/yi1fUYG.png)
 
