@@ -93,7 +93,7 @@
 
 - [AP Enslavement Precept](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/%5BAP%5D-Enslavement-Precept)
 
-- [Apparels](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Apparels)
+- [Apparels](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Apparels---Mods-integration)
 
 - [Hairs](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Beards-and-Hairs)
 
