@@ -14,4 +14,4 @@ Click on one of the categories to discover the details :
 
 [![](https://i.imgur.com/ClBMk4r.png)](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Mods-integration)
 
-![](https://i.imgur.com/J51wkz7.png)](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Weapons)
+[![](https://i.imgur.com/J51wkz7.png)](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Weapons)
