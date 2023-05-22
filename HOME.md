@@ -13,3 +13,5 @@ Click on one of the categories to discover the details :
 [![](https://i.imgur.com/BJyAu2K.png)](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Memes)
 
 [![](https://i.imgur.com/ClBMk4r.png)](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Mods-integration)
+
+![](https://i.imgur.com/J51wkz7.png)
