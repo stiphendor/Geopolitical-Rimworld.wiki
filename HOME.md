@@ -1,6 +1,7 @@
 ![](https://i.imgur.com/nQ0IvmX.png)
 
 Welcome to the Geopolitical Rimworld wiki!
+Click on one of the categories to discover the details :
 
 [![](https://i.imgur.com/eMDsH7q.png)](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Factions)
 
