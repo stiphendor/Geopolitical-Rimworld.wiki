@@ -13,7 +13,6 @@
 
 ![](https://i.imgur.com/J51wkz7.png)
 ![](https://i.imgur.com/a0zB5KS.png)
-![](https://i.imgur.com/KycaHKt.png)
 
 ![](https://i.imgur.com/yi1fUYG.png)
 
