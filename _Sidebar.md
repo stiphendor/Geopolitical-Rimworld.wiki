@@ -111,4 +111,4 @@
 
 - [Vanilla Trading Expanded](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Vanilla-Trading-Expanded)
 
-- [Weapons](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Weapons----Mods-integration)
+- [Weapons](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Weapons-----Mods-integration)
