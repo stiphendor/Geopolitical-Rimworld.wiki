@@ -36,11 +36,20 @@ All pistols have vanilla autopistol stats.
 
 ![](https://i.imgur.com/oYl7449.png)
 All rifles have vanilla assault rifle stats.
-
+![](https://i.imgur.com/9fZ6K55.png)
+![](https://i.imgur.com/zGElzL6.png)
+![](https://i.imgur.com/j2UqkEc.png)
+![](https://i.imgur.com/1DPEbA2.png)
+![](https://i.imgur.com/IKDi94T.png)
 
 ![](https://i.imgur.com/p79WalQ.png)
 All machine guns have vanilla minigun stats.
-
+![](https://i.imgur.com/kiOmlVF.png)
+![](https://i.imgur.com/QB9JcMs.png)
+![](https://i.imgur.com/cMEYySc.png)
 
 ![](https://i.imgur.com/hIu48Z1.png)
 All snipers have vanilla sniper rifle stats.
+![](https://i.imgur.com/4bEGx4w.png)
+![](https://i.imgur.com/eTGmDVR.png)
+![](https://i.imgur.com/ejB51gb.png)
