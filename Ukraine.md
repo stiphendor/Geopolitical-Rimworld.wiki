@@ -1,4 +1,4 @@
-![](https://i.imgur.com/qHhwaHo.png)
+![](https://i.imgur.com/eQAdHoY.png)
 
 ![](https://i.imgur.com/BJyAu2K.png)
 ![](https://i.imgur.com/6UGPyBp.png)
