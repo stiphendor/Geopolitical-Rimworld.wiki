@@ -30,11 +30,17 @@ Tools are objects that are really missing in the vanilla game, this mod remedies
 ![](https://i.imgur.com/RiIT62Y.png)
 
 ![](https://i.imgur.com/HTxAkIT.png)
+All pistols have vanilla autopistol stats.
 ![](https://i.imgur.com/qozbd4f.png)
 ![](https://i.imgur.com/Gceoi1s.png)
 
 ![](https://i.imgur.com/oYl7449.png)
+All rifles have vanilla assault rifle stats.
+
 
 ![](https://i.imgur.com/p79WalQ.png)
+All machine guns have vanilla minigun stats.
+
 
 ![](https://i.imgur.com/hIu48Z1.png)
+All snipers have vanilla sniper rifle stats.
