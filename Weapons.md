@@ -23,3 +23,13 @@ Tools are objects that are really missing in the vanilla game, this mod remedies
 ![](https://i.imgur.com/0j3h2Nw.png)
 ![](https://i.imgur.com/N82cBaM.png)
 ![](https://i.imgur.com/7peAraj.png)
+
+![](https://i.imgur.com/1yDeChd.png)
+
+![](https://i.imgur.com/HTxAkIT.png)
+
+![](https://i.imgur.com/oYl7449.png)
+
+![](https://i.imgur.com/p79WalQ.png)
+
+![](https://i.imgur.com/hIu48Z1.png)
