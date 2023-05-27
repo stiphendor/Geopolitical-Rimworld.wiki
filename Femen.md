@@ -8,6 +8,7 @@
 Femen pawns are naked
 
 ![](https://i.imgur.com/yi1fUYG.png)
+![](https://i.imgur.com/NL76iOu.png)
 
 ![](https://i.imgur.com/W4ctPnI.png)
 
