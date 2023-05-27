@@ -12,6 +12,7 @@ Radical Ecologist pawns use basic apparels as well as clothing from other mods l
 ![](https://i.imgur.com/WwrS0oM.png)
 
 ![](https://i.imgur.com/yi1fUYG.png)
+![](https://i.imgur.com/hhexxWu.png)
 
 ![](https://i.imgur.com/W4ctPnI.png)
 
