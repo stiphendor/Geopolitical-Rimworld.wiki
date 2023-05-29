@@ -12,7 +12,9 @@
 
 ![](https://i.imgur.com/yi1fUYG.png)
 ![](https://i.imgur.com/e59FLUI.png)
+With [Vanilla Apparel Expanded — Accessories](https://steamcommunity.com/workshop/filedetails/?id=2521176396), this pawn will wear explosive belt.
 ![](https://i.imgur.com/WuxVAjW.png)
+With [Vanilla Apparel Expanded — Accessories](https://steamcommunity.com/workshop/filedetails/?id=2521176396), this pawn will wear explosive belt.
 ![](https://i.imgur.com/gJgQaxO.png)
 ![](https://i.imgur.com/eC3uoH9.png)
 ![](https://i.imgur.com/O3cWcrI.png)
