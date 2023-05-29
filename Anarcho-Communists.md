@@ -14,8 +14,4 @@
 
 ![](https://i.imgur.com/yi1fUYG.png)
 
-![](https://i.imgur.com/W4ctPnI.png)
-
-![](https://i.imgur.com/wQKSlQF.png)
-
 ![](https://i.imgur.com/WotPvqr.png)
