@@ -3,7 +3,7 @@
 ![](https://i.imgur.com/BJyAu2K.png)
 ![](https://i.imgur.com/FobkVOv.png)
 * God emperor meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
-* Nationaliste meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
+* Nationalist meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
 * Authority meme requires [Political Compass - Mort's Ideologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2932322843)
 
 ![](https://i.imgur.com/DuASsuI.png)
