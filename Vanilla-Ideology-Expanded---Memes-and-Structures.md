@@ -4,11 +4,11 @@ The mod [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunit
 
 Here is the list of factions that use memes from Vanilla Ideology Expanded - Memes and Structures :
 
-- [Anarchists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarchists) Egalitarian and Emancipation
+- [Anarchists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarchists) Emancipation
 
 - [Anarcho-Communists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarcho-Communists) Egalitarian and Emancipation
 
-- [Anarcho-Feminists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarcho-Feminists) Egalitarian and Emancipation
+- [Anarcho-Feminists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarcho-Feminists) Emancipation
 
 - [Antifascists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Antifascists) Egalitarian, Emancipation and Blood court
 
