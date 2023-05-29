@@ -54,7 +54,7 @@ Here is the list of factions that use memes from Vanilla Ideology Expanded - Mem
 
 - [Yakuzas :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Yakuzas) Structure Shintaoism and Trader
 
-- [Yellow Vests :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Yellow-Vests) Party life
+- [Yellow Vests :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Yellow-Vests) Fire worship and Party life
 
 
 
