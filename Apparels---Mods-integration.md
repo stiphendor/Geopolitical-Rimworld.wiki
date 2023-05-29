@@ -19,4 +19,4 @@ Some clothes from some mods will appear on Geopolitical Rimworld's pawns, here i
 
 ## [Vanilla Apparel Expanded — Accessories](https://steamcommunity.com/workshop/filedetails/?id=2521176396)
 
-- Terrorist woman and melee wear explosive belt.
+- Terrorist woman and terrorist melee wear explosive belt.
