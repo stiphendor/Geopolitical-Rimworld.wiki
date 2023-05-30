@@ -2,7 +2,7 @@
 
 With the mod [Vanilla Trading Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2785616901), some factions (more or less honest) will offer you their bank service : 
 
-## Mafia and Yakuzas : 
+## [Mafia](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Italians-mafiosi) and [Yakuzas](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Yakuzas) : 
 
 It is strongly discouraged to do business with these factions unless you have no other choice...
 
@@ -27,7 +27,7 @@ Long Term Loan : They loan **2**, you repay **4**, you have **60** days to repay
 Mortgage Loan : They loan **3**, you repay **4.5**, you have **120** days to repay, **5%** interest per day late
 
 
-## Jews and Swiss : 
+## [Jews](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Jews) and ![https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Switzerland](Switzerland) :
 
 Here are the 2 factions with which it is in your interest to get along well if you want to use banking services in your game !
 
