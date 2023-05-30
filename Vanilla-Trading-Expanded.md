@@ -27,7 +27,7 @@ Long Term Loan : They loan **2**, you repay **4**, you have **60** days to repay
 Mortgage Loan : They loan **3**, you repay **4.5**, you have **120** days to repay, **5%** interest per day late
 
 
-## [Jews](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Jews) and ![https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Switzerland](Switzerland) :
+## [Jews](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Jews) and ![Switzerland](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Switzerland) :
 
 Here are the 2 factions with which it is in your interest to get along well if you want to use banking services in your game !
 
