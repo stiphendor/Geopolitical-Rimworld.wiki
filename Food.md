@@ -14,3 +14,6 @@ Each recipe can be unlocked by completing the search for the faction it comes fr
 ![](https://i.imgur.com/miTg0r7.png)
 
 ![](https://i.imgur.com/AqgXKdH.png)
+![](https://i.imgur.com/R5PHCG8.png)
+![](https://i.imgur.com/nudJYlW.png)
+![](https://i.imgur.com/mChq14S.png)
