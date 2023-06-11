@@ -10,7 +10,7 @@ These mods are highly recommended to benefit from the overall experience of geop
 
 - [Alpha Memes](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Alpha-Memes)
 
-![](https://i.imgur.com/BiJImed.png)
+![](https://i.imgur.com/U4qCG5J.png)
 These mods add memes or precepts to certain factions
 
 - [AP Slaveholding](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/%5BAP%5D-Slaveholding)
