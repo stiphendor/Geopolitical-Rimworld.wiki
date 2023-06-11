@@ -4,11 +4,11 @@ Here is the list of factions that use memes from [Political Compass - Mort's Ide
 
 - [Anarchists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarchists) Liberty (and No leader precept)
 
-- [Anarcho-Communists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarcho-Communists) Liberty and Wealth euqality (No leader precept and house strict equality)
+- [Anarcho-Communists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarcho-Communists) Liberty and Wealth equality (No leader precept and house strict equality)
 
 - [Anarcho-Feminists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Anarcho-Feminists) Liberty (and No leader precept)
 
-- [Antifascists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Antifascists)  Wealth euqality
+- [Antifascists :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Antifascists)  Wealth equality
 
 - [Buddhists Monks :](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Buddhists-monks) Wealth equality
 
