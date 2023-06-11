@@ -1,1 +1,0 @@
-[AP] Enslavement Precept
