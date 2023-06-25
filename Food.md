@@ -3,6 +3,8 @@ Geopolitical rimworld adds about twenty new meals based on the traditional dishe
 Each recipe can be unlocked by completing the search for the faction it comes from.
 
 ![](https://i.imgur.com/8jiHsI2.png)
+![](https://i.imgur.com/u2aCrOC.png)
+![](https://i.imgur.com/6CKcZWl.png)
 
 ![](https://i.imgur.com/OAytn04.png)
 ![](https://i.imgur.com/jCIyQkr.png)
