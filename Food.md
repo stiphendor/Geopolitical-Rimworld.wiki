@@ -32,7 +32,7 @@ Each recipe can be unlocked by completing the search for the faction it comes fr
 ![](https://i.imgur.com/qEvAYOL.png)
 
 ![](https://i.imgur.com/AqgXKdH.png)
-![](https://i.imgur.com/R5PHCG8.png)
+![](https://i.imgur.com/wbK4dvJ.png)
 ![](https://i.imgur.com/nudJYlW.png)
 ![](https://i.imgur.com/mChq14S.png)
 ![](https://i.imgur.com/KXC8GYM.png)
