@@ -3,14 +3,21 @@
 The mod [Ideology Virtues](https://steamcommunity.com/sharedfiles/filedetails/?id=3459205505) adds a bonus/penalty system to certain memes based on the traits of your pawns.
   :
 
-- Christianity : Preferred trait : Disapproved trait : 
+- Christianity : 
+                 Preferred trait : Dislike Women
+                 Disapproved trait : Bisexual, Gay
 
-- Judaism : Preferred trait : Disapproved trait : 
+- Judaism : 
+                 Preferred trait : Dislike Women
+                 Disapproved trait : Bisexual, Gay
 
-- Islam : Preferred trait : Disapproved trait : 
+- Islam : 
+                 Preferred trait : Dislike Women
+                 Disapproved trait : Bisexual, Gay
 
 - Buddhism : 
                  Preferred traits : Kind, Masochist, Asexual, Ascetic
                  Disapproved traits : Wimp, Jealous, Cannnibal, Abrasive
 
-- Klan :  Preferred trait : Disapproved trait : 
+- Klan :
+                   Preferred trait : Dislike Women
