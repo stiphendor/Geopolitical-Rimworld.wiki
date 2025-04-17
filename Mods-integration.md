@@ -26,6 +26,8 @@ These mods have been specially patched to add content to geopolitical rimworld :
 
 - [Hairs](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Beards-and-Hairs)
 
+- [Ideology Virtues](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ideology-virtues)
+
 - [Items sold by traders](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Items-sold-by-traders)
 
 - [Rim war](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Rim-War)
