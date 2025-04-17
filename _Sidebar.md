@@ -97,6 +97,8 @@
 
 - [Humanoid Alien Races](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Humanoid-Alien-Race)
 
+- [Ideology Virtues](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ideology-virtues)
+
 - [Items sold by traders](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Items-sold-by-traders)
 
 - [Political Compass - Mort's Ideologies](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Political-Compass---Mort's-Ideologies)
