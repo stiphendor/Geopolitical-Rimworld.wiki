@@ -2,6 +2,7 @@
 
 ![](https://i.imgur.com/BJyAu2K.png)
 ![](https://i.imgur.com/tZzAfOZ.png)
+* Party Life meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
 * Cowboys meme requires [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814)
 
 ![](https://i.imgur.com/DuASsuI.png)
