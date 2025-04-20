@@ -3,10 +3,8 @@
 ![](https://i.imgur.com/BJyAu2K.png)
 ![](https://i.imgur.com/kHo0wju.png)
 * Fishing culture meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500) and [Vanilla Fishing Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1914064942)
-* Egalitarian meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
-
-
-Vanilla Fishing Expanded
+* Cowboys meme requires [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814)
+* Liberty meme requires [Political Compass - Mort's Ideologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2932322843)
 
 ![](https://i.imgur.com/DuASsuI.png)
 ![](https://i.imgur.com/x9o8Dwg.png)
