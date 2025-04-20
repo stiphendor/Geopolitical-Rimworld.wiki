@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/KNC16if.png)
 
 ![](https://i.imgur.com/BJyAu2K.png)
-![](https://i.imgur.com/O52e201.png)
+![](https://i.imgur.com/V5uC4E7.png)
 * Progressive meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
 * Elders meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
 
