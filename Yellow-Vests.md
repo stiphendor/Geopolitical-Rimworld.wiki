@@ -4,6 +4,8 @@
 ![](https://i.imgur.com/OG3Jhyj.png)
 * Fire Worship meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
 * Party life meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
+* Emancipation meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
+* Wealth equality meme requires [Political Compass - Mort's Ideologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2932322843)
 
 ![](https://i.imgur.com/DuASsuI.png)
 ![](https://i.imgur.com/XRpbinv.png)
