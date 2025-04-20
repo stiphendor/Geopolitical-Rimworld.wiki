@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/in6EvLa.png)
 
 ![](https://i.imgur.com/BJyAu2K.png)
-![](https://i.imgur.com/bgsOUeS.png)
+![](https://imgur.com/a/A76b2PN.png)
 
 ![](https://i.imgur.com/DuASsuI.png)
 ![](https://i.imgur.com/M7xZbxV.png)
