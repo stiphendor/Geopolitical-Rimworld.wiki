@@ -2,6 +2,7 @@
 
 ![](https://i.imgur.com/BJyAu2K.png)
 ![](https://i.imgur.com/8hlBbAd.png)
+* Party Life meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
 
 ![](https://i.imgur.com/DuASsuI.png)
 ![](https://i.imgur.com/M7xZbxV.png)
