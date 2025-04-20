@@ -4,6 +4,7 @@
 ![](https://i.imgur.com/6FUGbWK.png)
 * Xenophilia meme requires [Humanoid Alien Races](https://steamcommunity.com/workshop/filedetails/?id=839005762)
 * Egalitarian meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
+* Liberty meme requires [Political Compass - Mort's Ideologies](https://steamcommunity.com/sharedfiles/filedetails/?id=2932322843)
 
 ![](https://i.imgur.com/DuASsuI.png)
 ![](https://i.imgur.com/batIoRS.png)
