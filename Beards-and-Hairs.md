@@ -4,6 +4,7 @@ The hair and beards available for pawns in Geopolitical Rimworld use specific ta
 - [[1.5] Odz Hairs - Male](https://steamcommunity.com/sharedfiles/filedetails/?id=3430350208)
 - [[1.5] Odz Hairs - Female](https://steamcommunity.com/sharedfiles/filedetails/?id=3430350397)
 - [Erin's Hairstyles 2](https://steamcommunity.com/sharedfiles/filedetails/?id=2849477421)
+- [Erin's Baldur's Gate 3 Hairs](https://steamcommunity.com/sharedfiles/filedetails/?id=3069933015)
 - [Galactic Hairs](https://steamcommunity.com/sharedfiles/filedetails/?id=2278578765)
 - [Hair Extensions](https://steamcommunity.com/sharedfiles/filedetails/?id=2295386535)
 - [Morphs Assorted: Hairs](https://steamcommunity.com/sharedfiles/filedetails/?id=2718021679)
