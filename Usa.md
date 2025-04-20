@@ -2,6 +2,7 @@
 
 ![](https://i.imgur.com/BJyAu2K.png)
 ![](https://i.imgur.com/77whRWZ.png)
+* Cowboys meme requires [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814)
 
 ![](https://i.imgur.com/DuASsuI.png)
 ![](https://i.imgur.com/5LluII0.png)
