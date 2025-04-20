@@ -2,7 +2,10 @@
 
 ![](https://i.imgur.com/BJyAu2K.png)
 ![](https://i.imgur.com/kHo0wju.png)
-Vanilla Ideology Expanded - Memes and Structures
+* Fishing culture meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500) and [Vanilla Fishing Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1914064942)
+* Egalitarian meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
+
+
 Vanilla Fishing Expanded
 
 ![](https://i.imgur.com/DuASsuI.png)
