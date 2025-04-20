@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/8xf7KKW.png)
 
 ![](https://i.imgur.com/BJyAu2K.png)
-![](https://i.imgur.com/cqJoOdn.png)
+![](https://i.imgur.com/uAaGTcK.png)
 * Xenophilia meme requires [Humanoid Alien Races](https://steamcommunity.com/workshop/filedetails/?id=839005762)
 * Party Life meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
 * Healthcare meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
