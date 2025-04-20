@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/hPVuZIO.png)
 
 ![](https://i.imgur.com/BJyAu2K.png)
-![](https://i.imgur.com/3HA44PV.png)
+![](https://i.imgur.com/Ea2SVBc.png)
 * Xenophilia meme requires [Humanoid Alien Races](https://steamcommunity.com/workshop/filedetails/?id=839005762)
 * Aristocratic meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
 
