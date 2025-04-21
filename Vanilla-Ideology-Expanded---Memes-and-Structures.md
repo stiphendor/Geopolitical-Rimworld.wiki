@@ -1,6 +1,6 @@
 The mod [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500) is highly recommended to get the full Geopolitical Rimworld experience.
 
-![](https://steamuserimages-a.akamaihd.net/ugc/1925877686172860518/99D779A2C5701B236F1A2494BF2C201391AC7F09/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+![](https://images.steamusercontent.com/ugc/2478742102084295210/86125AD0303C5F4FC86291C5B077860737E35661/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
 Here is the list of factions that use memes from Vanilla Ideology Expanded - Memes and Structures :
 
