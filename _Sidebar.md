@@ -112,3 +112,5 @@
 - [Vanilla Trading Expanded](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Vanilla-Trading-Expanded)
 
 - [Weapons](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Weapons-----Mods-integration)
+
+- [[K4G] PawnKind Extension](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/%5BK4G%5D-PawnKind-Extension)
