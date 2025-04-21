@@ -1,6 +1,6 @@
-The mod [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814) is highly recommended to get the full Geopolitical Rimworld experience.
+![](https://images.steamusercontent.com/ugc/2518148598792538373/0F1420AA45AA5FA08F15C51CB0C5358CF227A363/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true)
 
-![](https://steamuserimages-a.akamaihd.net/ugc/1885344749598065250/96F24B596E33585657D6FCAA2824B9CC6EDB4993/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+The mod [Alpha Memes](https://steamcommunity.com/sharedfiles/filedetails/?id=2661356814) is highly recommended to get the full Geopolitical Rimworld experience.
 
 Here is the list of factions that use memes from Alpha Memes :
 
