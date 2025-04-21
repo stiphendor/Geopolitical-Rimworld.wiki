@@ -1,0 +1,1 @@
+With the mod [K4G] PawnKind Extension, Civilians will have different hairstyles and beards than the military of their faction, which is not possible with the base game.
