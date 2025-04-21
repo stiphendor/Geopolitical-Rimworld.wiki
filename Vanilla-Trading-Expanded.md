@@ -1,4 +1,4 @@
-![](https://steamuserimages-a.akamaihd.net/ugc/1925877686173522835/3EC0EAB5E49A358CA992F0C6F1253B9590920C6B/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+![](https://images.steamusercontent.com/ugc/2478742102084290107/483BB8CF3FB412BE6FD7E096DE6D3E1A8EB299B6/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
 With the mod [Vanilla Trading Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2785616901), some factions (more or less honest) will offer you their bank service : 
 
