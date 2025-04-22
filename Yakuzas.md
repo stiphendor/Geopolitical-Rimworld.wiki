@@ -20,8 +20,5 @@
 ![](https://i.imgur.com/iE8BLsP.png)
 ![](https://i.imgur.com/xIKmY4L.png)
 
-![](https://i.imgur.com/W4ctPnI.png)
-
 ![](https://i.imgur.com/wQKSlQF.png)
-
-![](https://i.imgur.com/WotPvqr.png)
+![](https://i.imgur.com/Fj4Xh7g.png)
