@@ -6,6 +6,7 @@
 * Elders meme requires [Vanilla Ideology Expanded - Memes and Structures](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500)
 
 ![](https://i.imgur.com/DuASsuI.png)
+![](https://i.imgur.com/6MnjkAu.png)
 
 ![](https://i.imgur.com/yi1fUYG.png)
 ![](https://i.imgur.com/G2bUGvm.png)
