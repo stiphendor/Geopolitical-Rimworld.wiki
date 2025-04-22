@@ -2,7 +2,7 @@ Trading may be a little more complicated in Geopolitical Rimworld. Each faction'
 
 You can find the stock of the main resources sold by each faction on their dedicated page, and here's a summary table of what the faction bases sell. This is just a summary; it's obvious that you won't find the same kind of medicine among the ecologists as among the Swiss!
 
-![](https://i.imgur.com/2Kj8gcC.png)
+![](https://i.imgur.com/iAQGpCk.png)
 
 
 You can find items from many mods at some traders, here is a list to help you find what you are looking for:
