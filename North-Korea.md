@@ -22,7 +22,7 @@
 ![](https://i.imgur.com/S5E3NC6.png)
 
 ![](https://i.imgur.com/W4ctPnI.png)
-![](https://i.imgur.com/el3Deb2.png)
+
 ![](https://i.imgur.com/1uN7n3W.png)
 
 ![](https://i.imgur.com/wQKSlQF.png)
