@@ -16,5 +16,4 @@ Ecologist pawns use basic apparels as well as clothing from other mods like [Eri
 ![](https://i.imgur.com/W4ctPnI.png)
 
 ![](https://i.imgur.com/wQKSlQF.png)
-
-![](https://i.imgur.com/WotPvqr.png)
+![](https://i.imgur.com/hm7d19W.png)
