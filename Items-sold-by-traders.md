@@ -255,3 +255,8 @@ Plants added by this mod are sold in the bases and caravans of the following fac
 - [Israel](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Isra%C3%ABl) : Avocados, mangoes
 
 - [Jews](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Jews) : Avocados, mangoes
+
+
+## [[K4G] Make RimWorld Great Again](https://steamcommunity.com/sharedfiles/filedetails/?id=3351489196) : 
+
+- [Usa](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Usa) : Fast Food
