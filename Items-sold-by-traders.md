@@ -1,3 +1,10 @@
+Trading may be a little more complicated in Geopolitical Rimworld. Each faction's stock is more or less based on its exports in the real world. So, before embarking on a dangerous caravan journey, make sure the faction you're visiting has what you're looking for.
+
+You can find the stock of the main resources sold by each faction on their dedicated page, and here's a summary table of what the faction bases sell. This is just a summary; it's obvious that you won't find the same kind of medicine among the ecologists as among the Swiss!
+
+![](https://i.imgur.com/2Kj8gcC.png)
+
+
 You can find items from many mods at some traders, here is a list to help you find what you are looking for:
 
 ## [Erin's Japanese Cuisine](https://steamcommunity.com/sharedfiles/filedetails/?id=2542432157) : 
