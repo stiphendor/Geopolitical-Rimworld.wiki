@@ -22,7 +22,7 @@
 ![](https://i.imgur.com/ZoyIIhu.png)
 
 ![](https://i.imgur.com/irEg8ya.png)
-https://i.imgur.com/BkRIPuV.png
+![](https://i.imgur.com/BkRIPuV.png)
 Download special pawns [here](https://www.patreon.com/posts/127294234)
 
 ![](https://i.imgur.com/W4ctPnI.png)
