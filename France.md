@@ -26,7 +26,8 @@
 ![](https://i.imgur.com/uyKApN3.png)
 
 ![](https://i.imgur.com/irEg8ya.png)
-Download Emmanuel Macron [here](https://www.patreon.com/posts/127294234)
+![](https://i.imgur.com/JfocPS4.png)
+Download special pawns [here](https://www.patreon.com/posts/127294234)
 
 ![](https://i.imgur.com/W4ctPnI.png)
 ![](https://i.imgur.com/jCIyQkr.png)
