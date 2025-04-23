@@ -204,7 +204,7 @@ The mechanoid components added by this mod can be found in the following bases a
 - [Usa](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Usa)
 
 
-## [Vanilla Factions Expanded - Medieval](https://steamcommunity.com/sharedfiles/filedetails/?id=2023513450) : 
+## [Vanilla Factions Expanded - Medieval 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3444347874) : 
 
 Some items added by this mod can be found in the following bases and caravans:
 
