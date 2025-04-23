@@ -4,6 +4,10 @@ Welcome to the Geopolitical Rimworld wiki!
 
 Click on one of the categories to discover the details :
 
+[![](https://i.imgur.com/c66IiyJ.png)](
+
+[![](https://i.imgur.com/Kq2K7Cq.png)](
+
 [![](https://i.imgur.com/eMDsH7q.png)](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Factions)
 
 [![](https://i.imgur.com/kS9ZTEB.png)](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Backstories)
