@@ -4,7 +4,7 @@ Welcome to the Geopolitical Rimworld wiki!
 
 Click on one of the categories to discover the details :
 
-[![](https://i.imgur.com/c66IiyJ.png)](
+[![](https://i.imgur.com/c66IiyJ.png)](https://www.patreon.com/posts/127293842)
 
 [![](https://i.imgur.com/Kq2K7Cq.png)](
 
