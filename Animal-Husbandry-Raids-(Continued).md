@@ -3,39 +3,31 @@
 With [Animal Husbandry Raids](https://steamcommunity.com/sharedfiles/filedetails/?id=2052156867), animals will join certain factions during their raids, some of these animals require other mods to appear : 
 
 
-- Australia
-- Brazil
-- Canada
-- China
-- France
-- Israël
-- Mexico
-- North Korea
-- South Korea
-- Russia
-- Sweden
-- Switzerland
-- United Kingdom
-- Usa
-- Ukraine
+- Australia : German Shepherd, Kangaroo
+- Brazil : German Shepherd, Jaguar
+- Canada : German Shepherd, Caribou
+- China : German Shepherd, Panda
+- France : German Shepherd
+- Israël : German Shepherd
+- Mexico : German Shepherd
+- South Korea : German Shepherd, Tiger
+- Russia : German Shepherd, Grizzly
+- Sweden : German Shepherd, Moose, Husky
+- Switzerland : German Shepherd, Ibex, Bernese Mountain Dog
+- United Kingdom : German Shepherd, Beagle, Bull Mastiff
+- Usa : German Shepherd, Bald Eagle
+- Ukraine : German Shepherd
 
-- Ecologists
+- Ecologists : Donkey, Goats, Sheep
 
-- Buddhists monks
-- Christians
-- Muslims
-- Jewish
+- Buddhists monks : Panda
+- Christians : Cow
+- Muslims : Camel, Goat
 
-- Anarchists
-- Anarcho-Communists
-- Anarcho-Feminists
-- Antifascists
-- Radical ecologists
-- Femen
-- Ku Klux Klan
-- Skinheads
-- Terrorists Islamists
-- Yellow Vests
+- Anarchists, Anarcho-Feminists and Anarcho-Communists : German Shepherd, Rottweiler, Bull Mastiff
+- Antifascists : Rottweiler
+- Skinheads : Rottweiler, Doberman
+- Terrorists Islamists : Camel, Goat
+- Yellow Vests : German Shepherd, Rottweiler, Bull Mastiff
 
-- Italians mafiosi
-- Yakuzas
+- Italians mafiosi : Doberman, Great Dane, Rottweiler, Bull Mastiff
