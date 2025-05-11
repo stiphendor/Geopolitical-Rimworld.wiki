@@ -32,7 +32,7 @@ These mods have been specially patched to add content to geopolitical rimworld :
 
 - [Rim war](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Rim-War)
 
-- [Melee Animation](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Rim-War)
+- [Melee Animation](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Melee-Animation)
 
 - [Tree chopping speed stat](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Tree-Chopping-Speed-Stat)
 
