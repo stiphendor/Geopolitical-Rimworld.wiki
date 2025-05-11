@@ -7,6 +7,20 @@ You can find the stock of the main resources sold by each faction on their dedic
 
 You can find items from many mods at some traders, here is a list to help you find what you are looking for:
 
+## [Ancien urban ruins](https://steamcommunity.com/workshop/filedetails/?id=3316062206) : 
+
+Intelligence maps can be found in the following bases and caravans:
+
+- [Ecologists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ecologists)
+
+- [Radical ecologists](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Radical-ecologists)
+
+- [Italians mafiosi](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Italians-mafiosi)
+
+- [Yakuzas](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Yakuzas)
+
+
+
 ## [Erin's Japanese Cuisine](https://steamcommunity.com/sharedfiles/filedetails/?id=2542432157) : 
 
 The food added by this mod can be found in the following bases and caravans:
