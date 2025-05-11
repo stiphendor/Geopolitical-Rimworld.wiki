@@ -101,6 +101,8 @@
 
 - [Items sold by traders](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Items-sold-by-traders)
 
+- [Melee Animation](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Melee-Animation)
+
 - [Political Compass - Mort's Ideologies](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Political-Compass---Mort's-Ideologies)
 
 - [Rim war](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Rim-War)
