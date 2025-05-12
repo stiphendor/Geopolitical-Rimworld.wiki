@@ -19,6 +19,7 @@ Intelligence maps can be found in the following bases and caravans:
 
 - [Yakuzas](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Yakuzas)
 
+They can also be found on anarchist, environmentalist, anti-fascist, mafia and yakuza pawns
 
 
 ## [Erin's Japanese Cuisine](https://steamcommunity.com/sharedfiles/filedetails/?id=2542432157) : 
