@@ -20,6 +20,8 @@ These mods add memes or precepts to certain factions
 ![](https://i.imgur.com/k02RNOh.png)
 These mods have been specially patched to add content to geopolitical rimworld :
 
+- [Ancient urban Ruins](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Ancient-urban-ruins)
+
 - [Animal Husbandry Raids](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Animal-Husbandry-Raids-(Continued))
 
 - [Apparels](https://github.com/stiphendor/Geopolitical-Rimworld/wiki/Apparels---Mods-integration)
